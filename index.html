@@ -52,6 +52,11 @@
           </div>
           <p class="work-aside">A selection of ideas brought to life with good people.</p>
         </div>
+        <div class="project-filters" role="group" aria-label="Filter projects">
+          <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All work</button>
+          <button class="filter-button" type="button" data-filter="design" aria-pressed="false">Design</button>
+          <button class="filter-button" type="button" data-filter="development" aria-pressed="false">Development</button>
+        </div>
         <div class="project-grid">
           <article class="project-card project-card--lime" data-category="design">
             <div class="project-art project-art--orbit" aria-hidden="true"><span>orbit</span><i></i><b></b></div>
@@ -72,6 +77,8 @@
             <p>Making the everyday shop feel like a treat.</p>
           </article>
         </div>
+        <p class="visually-hidden" id="project-status" aria-live="polite"></p>
+        <script src="scripts/projects.js" defer></script>
       </section>
 
       <section class="contact section-wrap" id="contact">
