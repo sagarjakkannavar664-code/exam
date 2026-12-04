@@ -88,6 +88,27 @@
           <a class="contact-link" href="mailto:hello@example.com">hello@example.com <span aria-hidden="true">↗</span></a>
         </div>
         <p class="contact-note">Have a project, a question, or a recommendation for a really good lunch spot? My inbox is open.</p>
+        <form class="contact-form" id="contact-form">
+          <div class="form-row">
+            <label>
+              Your name
+              <input name="name" autocomplete="name" required>
+            </label>
+            <label>
+              Your email
+              <input name="email" type="email" autocomplete="email" required>
+            </label>
+          </div>
+          <label>
+            A little about it
+            <textarea name="message" rows="4" required></textarea>
+          </label>
+          <div class="form-footer">
+            <button type="submit">Check my message <span aria-hidden="true">↗</span></button>
+            <p id="form-status" role="status" aria-live="polite">This demo doesn't send messages. You can email hello@example.com instead.</p>
+          </div>
+        </form>
+        <script src="scripts/contact.js" defer></script>
       </section>
     </main>
 
